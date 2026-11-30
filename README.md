@@ -65,6 +65,16 @@ Free trial available. Use code **PROXY90** for an exclusive 10% discount.
 
 [MangoProxy](https://mangoproxy.com/?utm_source=any4ai&utm_medium=partner&utm_campaign=any4ai_github) — MangoProxy is a Residential, ISP, Mobile and Datacenter proxy service designed for professional tasks where stability, speed, and anonymity matter. Use code **ANY4AI** for 7% off Static ISP Proxies.
 
+<div align="center">
+  <p>
+    <a href="https://ipstar.io/?referrer=anycrawl">
+      <img src="assets/sponsors/ipstar.jpg" alt="IPStar" width="560">
+    </a>
+  </p>
+</div>
+
+[IPStar](https://ipstar.io/?referrer=anycrawl) — IPStar is a professional provider of global residential IP proxy solutions, with legally sourced, clean, 100% genuine residential IPs across 190+ countries and regions and a continuously updated pool of over 90 million IPs. It delivers stable service with a request success rate above 99.9%, supports ultra-high concurrency, and is compatible with standard SOCKS5 and HTTP(S) protocols. With affordable pricing and traffic that never expires, IPStar is built for big data scraping, large-scale cross-region downloading, e-commerce operations, and other automation tasks. Recharge now to enjoy an extra bonus of up to 8%.
+
 ## 📖 Overview
 
 AnyCrawl is a high‑performance crawling and scraping toolkit:

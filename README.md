@@ -73,7 +73,7 @@ Free trial available. Use code **PROXY90** for an exclusive 10% discount.
   </p>
 </div>
 
-[IPStar](https://ipstar.io/?referrer=anycrawl) — IPStar is a professional provider of global residential IP proxy solutions, with legally sourced, clean, 100% genuine residential IPs across 190+ countries and regions and a continuously updated pool of over 90 million IPs. It delivers stable service with a request success rate above 99.9%, supports ultra-high concurrency, and is compatible with standard SOCKS5 and HTTP(S) protocols. With affordable pricing and traffic that never expires, IPStar is built for big data scraping, large-scale cross-region downloading, e-commerce operations, and other automation tasks. Recharge now to enjoy an extra bonus of up to 8%.
+[IPStar](https://ipstar.io/?referrer=anycrawl) — Global Residential Proxies across 190+ countries, from $0.33/GB. Enjoy non-expiring traffic, 90M+ IPs, and up to 13% in extra bonuses on recharges and wallet top-ups.
 
 ## 📖 Overview
 

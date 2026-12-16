@@ -57,16 +57,6 @@ Free trial available. Use code **PROXY90** for an exclusive 10% discount.
 
 <div align="center">
   <p>
-    <a href="https://mangoproxy.com/?utm_source=any4ai&utm_medium=partner&utm_campaign=any4ai_github">
-      <img src="assets/sponsors/mangoproxy.png" alt="MangoProxy" width="560">
-    </a>
-  </p>
-</div>
-
-[MangoProxy](https://mangoproxy.com/?utm_source=any4ai&utm_medium=partner&utm_campaign=any4ai_github) — MangoProxy is a Residential, ISP, Mobile and Datacenter proxy service designed for professional tasks where stability, speed, and anonymity matter. Use code **ANY4AI** for 7% off Static ISP Proxies.
-
-<div align="center">
-  <p>
     <a href="https://ipstar.io/?referrer=anycrawl">
       <img src="assets/sponsors/ipstar.jpg" alt="IPStar" width="560">
     </a>
